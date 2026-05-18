@@ -1,5 +1,7 @@
 numpy 
 matplotlib
 tensorflow
+tensorflow-datasets
+importlib_resources
 scikit-learn
 jupyter 
